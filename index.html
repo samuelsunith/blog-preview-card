@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Blog preview card</title>
+
+  <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background-color: rgb(255, 213, 0);
+    }
+    .card {
+      display: flex;
+      flex-direction: column;
+      width: 250px;
+      margin: auto;
+      background-color: white;
+      border-color: black;
+      border-width: 1px;
+      border-style:solid;
+      border-radius: 12px;
+      padding: 14px;
+      box-shadow: 4px 4px 0px rgba(0, 0, 0, 1);
+    }
+    .main-image {
+      width: auto;
+      border-radius: 8px;
+      /*margin: auto;*/
+    }
+    .user-image {
+      width: 24px;
+    }
+    .user-details {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .user-name {
+      font-weight: bold;
+      font-size: x-small;
+    }
+    .tag {
+      background-color: rgb(255, 225, 0);
+      width: 48px;
+      padding: 8px;
+      text-align: center;
+      margin-top: 12px;
+      font-size: x-small;
+      font-weight: bold;
+      border-radius: 4px;
+    }
+    .paragraph {
+      color: grey;
+      font-size: small;
+    }
+    .heading {
+      margin: 0;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+    .heading:hover {
+      color: rgb(255, 225, 0);
+    }
+    .date {
+      font-size: small;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img class="main-image" src="assets/images/illustration-article.svg">
+    <span class="tag">Learning</span>
+
+    <p class="date">Published 21 Dec 2023</p>
+    
+    <h3 class="heading">HTML & CSS foundations</h3>
+    
+    <p class="paragraph">These languages are the backbone of every website, defining structure, content, and presentation.</p>
+
+    <div class="user-details">
+      <img class="user-image" src="assets/images/image-avatar.webp">
+      <span class="user-name">Greg Hooper</span>
+    </div>
+  </div>
+  
+  
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Samuel Satharla</a>.
+  </footer>
+</body>
+</html>
